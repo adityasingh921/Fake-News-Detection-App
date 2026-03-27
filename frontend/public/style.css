@@ -1,0 +1,83 @@
+/* 🌙 Global Styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+}
+
+/* 📰 Heading */
+h1 {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* 📦 Card Styling */
+.card {
+    border-radius: 15px;
+    background: rgba(30, 30, 30, 0.9);
+    color: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* 🔘 Buttons */
+button {
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* 📝 Textarea */
+textarea {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* 📊 Result Styling */
+#result {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* 🤖 Chatbox */
+.chatbox {
+    background: #2c2c2c;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* 📊 Dashboard Cards Colors */
+.bg-fake {
+    background-color: #dc3545 !important; /* red */
+}
+
+.bg-real {
+    background-color: #28a745 !important; /* green */
+}
+
+.bg-total {
+    background-color: #007bff !important; /* blue */
+}
+
+/* ✨ Input Fields */
+input, textarea {
+    background: #1e1e1e !important;
+    color: white !important;
+    border: 1px solid #555;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #aaa;
+}
